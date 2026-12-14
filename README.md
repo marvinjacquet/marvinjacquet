@@ -1,23 +1,17 @@
-<h1 align="left">Hi, welcome to my GitHub !</h1>
+<h1 align="left">Hi, I'm Marvin  !</h1>
 
-###
+I'm a <strong>PhD candidate</strong> at  TIMC lab and a <strong>pharmacy resident</strong> at CHU Grenoble Alpes. 
 
-<p align="left">I’m Marvin, a pharmacy resident and biostatistics student. <br>
-  My residency at CHU Grenoble Alpes mainly revolves around clinical pharmacy, pediatrics and clinical investigation. <br>
-  I currently am an intern at TIMC lab, working on deep learning, model interpretability and visualization of large-scale data in solid organ transplantation.</p>
-
-###
+My research focuses on applying deep learning, model interpretability and large-scale data visualization to pharmacoepidemiology in solid organ transplantation.
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="R" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="40" alt="markdown logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="40" alt="Markdown" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="40" alt="latex logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="40" alt="LaTeX" />
 </div>
-
-###
